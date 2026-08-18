@@ -24,8 +24,8 @@ Car Dashboard is an interactive automotive monitoring application that visualize
 
 | Platform | Source |
 |----------|----------|
-| .NET MAUI | https://github.com/syncfusion/maui-car-dashboard |
-| WPF | https://github.com/syncfusion/wpf-demos/tree/master/showcase/car%20dashboard |
+| .NET MAUI | [link](https://github.com/syncfusion/maui-car-dashboard) |
+| WPF | [link](https://github.com/syncfusion/wpf-demos/tree/master/showcase/car%20dashboard) |
 
 ---
 
